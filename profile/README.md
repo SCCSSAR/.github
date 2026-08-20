@@ -2,13 +2,13 @@
 
 We build software for search and rescue work, and we publish what we can so other teams can use it too.
 
-SCCSSAR is an all-volunteer search and rescue team in Santa Clara County, California. The code here came out of real callouts rather than a roadmap. A drone that could not report its position to the mapping software the ground team was already watching. Flight logs that had to be converted by hand after every flight. Photo evidence that had to be downloaded one image at a time, with the coordinates typed in from the screen.
+SCCSSAR is an all-volunteer search and rescue team in Santa Clara County, California. The code here came out of real callouts. A drone that could not report its position to the mapping software the ground team was already watching. Flight logs that had to be converted and uploaded into CalTopo by hand after every flight. Photo evidence that had to be downloaded one image at a time from CalTopo, with the coordinates typed in from the screen to support investigations.
 
-Every tool we can release is **BSD-3-Clause**. Take it, fork it, adapt it to your county. No attribution ceremony required, and nothing to buy.
+Every tool we can release is **BSD-3-Clause**. Take it, fork it, adapt it to your agency. No attribution ceremony required, and nothing to buy.
 
 ### What is here
 
-**[sar-drone-tracker](https://github.com/SCCSSAR/sar-drone-tracker)**: Puts a Skydio X10's live position into CalTopo, so the ground team tracks the aircraft on the same map they already have open.
+**[sar-drone-tracker](https://github.com/SCCSSAR/sar-drone-tracker)**: Puts a Skydio X10's live position into CalTopo, so the ground team tracks the aircraft on the same map they already have open. This is the laptop version, a more robust version is coming soon.
 
 **[csv_to_kml](https://github.com/SCCSSAR/csv_to_kml)**: Converts Skydio X10 flight telemetry into KML for import into CalTopo.
 
