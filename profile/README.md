@@ -7,7 +7,7 @@ SCCSSAR is an all-volunteer search and rescue team in Santa Clara County, Califo
 Every tool we can release is **BSD-3-Clause**. Take it, fork it, adapt it to your agency. No attribution ceremony required, and nothing to buy.
 
 ### What is here
-**[caltopo-evidence](https://github.com/SCCSSAR/sar-drone-tracker)**: Read-only extraction of photos and their metadata from a CalTopo map, producing a checksummed bundle: the original-resolution images, a CSV report, and an integrity manifest recording where every byte came from.
+**[caltopo-evidence](https://github.com/SCCSSAR/caltopo-evidence)**: Read-only extraction of photos and their metadata from a CalTopo map, producing a checksummed bundle: the original-resolution images, a CSV report, and an integrity manifest recording where every byte came from.
 
 **[sar-drone-tracker](https://github.com/SCCSSAR/sar-drone-tracker)**: Puts a Skydio X10's live position into CalTopo, so the ground team tracks the aircraft on the same map they already have open. This is the laptop version, a more robust version is coming soon.
 
