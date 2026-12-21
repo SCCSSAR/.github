@@ -4,7 +4,7 @@ We build software for search and rescue work, and we publish what we can so othe
 
 SCCSSAR is an all-volunteer search and rescue team in Santa Clara County, California. The code here came out of real callouts. A drone that could not report its position to the mapping software the ground team was already watching. Flight logs that had to be converted and uploaded into CalTopo by hand after every flight. Photo evidence that had to be downloaded one image at a time from CalTopo, with the coordinates typed in from the screen to support investigations. A call-out form retyped into one system after another while someone was missing. A team driving hours to another county's search that needed to know what the last team learned on the ground.
 
-Every tool we can release is **BSD-3-Clause**. Take it, fork it, adapt it to your agency. No attribution ceremony required, and nothing to buy from us. Some tools run on services you pay for yourself, so check what each one needs.
+Every tool we can release is **BSD-3-Clause**. Take it, fork it, adapt it to your agency. No attribution ceremony required (but always appreciated!), and nothing to buy from us. Some tools run on services you pay for yourself, so check what each one needs.
 
 ### What is here
 
